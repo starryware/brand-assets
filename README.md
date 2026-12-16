@@ -24,3 +24,5 @@ The wordmark uses **AERICK** (`AERICK.ttf`). The font file is not committed beca
 | `Logo drawing.DXF` | CAD drawing of the star |
 | `Starrware font.docx` | Word document with the wordmark text |
 | `Concepts/` | Early concept work from 2022: Photoshop files, an EPS drawing and 3D/CAD models |
+| `Folded Design/` | Earlier star designs, 2018-2022 |
+| `Drafts/` | 2022 logo drafts and font tests (PNG/PSD) |
