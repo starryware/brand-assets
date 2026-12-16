@@ -1,28 +1,28 @@
-# brand-assets
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo/starryware-logo-text-dark.svg">
+    <img alt="Starryware" src="logo/starryware-logo-text-light.svg" width="480">
+  </picture>
+</p>
 
-![Starryware](logo/Starryware%20With%20Text.png)
+Starryware brand assets.
 
-Logos, fonts and design source files for Starryware.
+## Logo
+
+SVGs in `logo/`. Use the `-light` files on light backgrounds (black ink) and the `-dark` files on dark backgrounds (white ink).
+
+| Asset | Light mode | Dark mode |
+| --- | --- | --- |
+| Star only | `starryware-logo-light.svg` | `starryware-logo-dark.svg` |
+| Text only (with underline) | `starryware-text-light.svg` | `starryware-text-dark.svg` |
+| Star with text | `starryware-logo-text-light.svg` | `starryware-logo-text-dark.svg` |
+
+The SVGs were traced from the original artwork, so they are outlines, not live text.
 
 ## Font
 
-The wordmark uses **AERICK** (`AERICK.ttf`). The font file is not committed because it is third-party; keep a local copy in `logo/` (it is git-ignored).
+The wordmark uses **AERICK**. The font file is third-party and is not committed (`*.ttf` is git-ignored).
 
-## Contents
+## History
 
-### `logo/`
-
-| File | Description |
-| --- | --- |
-| `Starryware With Text.png` | Star with "STARRYWARE" wordmark, black on white |
-| `Starryware transparent with Text.png` | Same, transparent background |
-| `2D Starryware Logo Transparent.png` | Star only, transparent background |
-| `2D Starryware Logo Transparent colourful.png` | Star only, colour version |
-| `2D Starryware Logo.xcf` | GIMP source for the 2D star |
-| `2D Starryware Logo Transparent.xcf` | GIMP source, transparent version |
-| `Starryware Logo.drawio` | draw.io diagram of the logo (3 pages) |
-| `Logo drawing.DXF` | CAD drawing of the star |
-| `Starrware font.docx` | Word document with the wordmark text |
-| `Concepts/` | Early concept work from 2022: Photoshop files, an EPS drawing and 3D/CAD models |
-| `Folded Design/` | Earlier star designs, 2018-2022 |
-| `Drafts/` | 2022 logo drafts and font tests (PNG/PSD) |
+The original PNGs, GIMP/Photoshop sources, draw.io diagram, CAD files and early concepts are in the git history (first commit).
