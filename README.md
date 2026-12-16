@@ -17,6 +17,8 @@ SVGs in `logo/`, with transparent PNG renders in `logo/png/` (same names; 1024x1
 | Text only (with underline) | `starryware-text-light.svg` | `starryware-text-dark.svg` |
 | Star with text | `starryware-logo-text-light.svg` | `starryware-logo-text-dark.svg` |
 
+`logo/png/starryware-github-avatar.png` is the white star on GitHub's dark background (`#0d1117`), 500x500, for the organisation avatar.
+
 The SVGs were traced from the original artwork, so they are outlines, not live text.
 
 ## Font
