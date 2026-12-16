@@ -9,7 +9,7 @@ Starryware brand assets.
 
 ## Logo
 
-SVGs in `logo/`, with transparent PNG renders in `logo/png/` (same names; 1024px wide for the star, 2000px wide for the others). Use the `-light` files on light backgrounds (black ink) and the `-dark` files on dark backgrounds (white ink).
+SVGs in `logo/`, with transparent PNG renders in `logo/png/` (same names; 1024x1024 square with padding for the star, 2000px wide for the others). Use the `-light` files on light backgrounds (black ink) and the `-dark` files on dark backgrounds (white ink).
 
 | Asset | Light mode | Dark mode |
 | --- | --- | --- |
